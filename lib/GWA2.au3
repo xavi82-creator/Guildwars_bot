@@ -1519,6 +1519,88 @@ Func AddHero($heroID)
 	Return SendPacket(0x8, $HEADER_HERO_ADD, $heroID)
 EndFunc
 
+Func AddHeroByName($heroname)
+	Info('Adding: ' & $heroname)
+	Switch $heroname
+	Case 'Norgu'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Norgu)
+	Case 'Goren'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Goren)
+	Case 'Tahlkora'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Tahlkora)
+	Case 'Master Of Whispers'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Master_Of_Whispers)
+	Case 'Acolyte Jin'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Acolyte_Jin)
+	Case 'Koss'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Koss)
+	Case 'Dunkoro'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Dunkoro)
+	Case 'Acolyte Sousuke'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Acolyte_Sousuke)
+	Case 'Melonni'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Melonni)
+	Case 'Zhed Shadowhoof'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Zhed_Shadowhoof)
+	Case 'General Morgahn'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_General_Morgahn)
+	Case 'Margrid The Sly'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Margrid_The_Sly)
+	Case 'Zenmai'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Zenmai)
+	Case 'Olias'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Olias)
+	Case 'Razah'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Razah)
+	Case 'MOX'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_MOX)
+	Case 'Keiran Thackeray'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Keiran_Thackeray)
+	Case 'Jora'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Jora)
+	Case 'Pyre Fierceshot'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Pyre_Fierceshot)
+	Case 'Anton'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Anton)
+	Case 'Livia'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Livia)
+	Case 'Hayda'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Hayda)
+	Case 'Kahmu'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Kahmu)
+	Case 'Gwen'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Gwen)
+	Case 'Xandra'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Xandra)
+	Case 'Vekk'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Vekk)
+	Case 'Ogden'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Ogden)
+	Case 'Mercenary1'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Mercenary_Hero_1)
+	Case 'Mercenary2'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Mercenary_Hero_2)
+	Case 'Mercenary3'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Mercenary_Hero_3)
+	Case 'Mercenary4'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Mercenary_Hero_4)
+	Case 'Mercenary5'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Mercenary_Hero_5)
+	Case 'Mercenary6'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Mercenary_Hero_6)
+	Case 'Mercenary7'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Mercenary_Hero_7)
+	Case 'Mercenary8'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Mercenary_Hero_8)
+	Case 'Miku'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Miku)
+	Case 'ZeiRi'
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_ZeiRi)	
+	Case Else
+		Return SendPacket(0x8, $HEADER_HERO_ADD, $ID_Ogden)
+		Return
+	EndSwitch
+EndFunc
 
 ;~ Kicks a hero from the party.
 Func KickHero($heroID)

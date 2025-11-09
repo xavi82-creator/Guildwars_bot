@@ -85,6 +85,15 @@ EndFunc
 Func SetupGemstoneFarm()
 	Info('Setting up farm')
 	SwitchMode($ID_NORMAL_MODE)
+	LoadSkillTemplate($GemstoneFarmSkillbar)
+	LeaveGroup()
+	AddHeroByName($HEROE1)
+	AddHeroByName($HEROE2)
+	AddHeroByName($HEROE3)
+	AddHeroByName($HEROE4)
+	AddHeroByName($HEROE5)
+	AddHeroByName($HEROE6)
+	AddHeroByName($HEROE7)
 	Info('Preparations complete')
 EndFunc
 
